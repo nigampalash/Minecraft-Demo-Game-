@@ -4,15 +4,10 @@ CraftVerse is a high-performance, feature-rich 3D Minecraft clone built on the w
 
 ---
 
-## 📸 Screenshots of the World
+## 📸 World Preview
 
-### 1. The Survival World & Player Character
-Explore rolling plains, deep rivers, village structures, and interactive farm crops.
-![CraftVerse World View](docs/screenshots/screenshot1.png)
-
-### 2. Mob Interactions & Ambient Elements
-Encounter passive pigs, aggressive zombies, guardian Iron Golems, villagers fleeing threats, and swimming fish.
-![Combat & Combat Particles](docs/screenshots/screenshot2.png)
+Explore the rolling plains, deep rivers, village structures, custom mob models, and distant snow-capped mountains.
+![CraftVerse World View](docs/screenshots/minecraft_world.png)
 
 ---
 
